@@ -14,15 +14,15 @@ x install rspack
 
 ## Code insight
 
-Total: **956,063** lines of code across **24443** files in the top 5 languages.
+Total: **958,101** lines of code across **24479** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 389,817 | 8,590 | 34,667 | 1580 |
-| JavaScript | 214,932 | 7,682 | 15,992 | 16425 |
-| TypeScript | 156,410 | 8,277 | 11,709 | 4116 |
+| Rust | 391,509 | 8,619 | 34,752 | 1583 |
+| JavaScript | 215,241 | 7,687 | 16,013 | 16455 |
+| TypeScript | 156,440 | 8,277 | 11,712 | 4118 |
 | Css | 142,366 | 512 | 3,161 | 1186 |
-| Json | 24,234 | 0 | 15 | 1136 |
+| Json | 24,237 | 0 | 15 | 1137 |
 
 ## Source
 
@@ -33,26 +33,26 @@ Total: **956,063** lines of code across **24443** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.4.0-rc.0` (2026-12-08)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 13,035 · **Forks**: 916 · **Open issues**: 3,795 · **Contributors**: 352
+- **Stars**: 13,038 · **Forks**: 915 · **Open issues**: 3,797 · **Contributors**: 355
 
 ## Totals (cumulative)
 
-- **Releases**: 254 · **Merged PRs**: 11771 · **Open PRs**: 206 · **Closed issues**: 3645 · **Open issues**: 150 · **Commits**: 11554
+- **Releases**: 254 · **Merged PRs**: 11820 · **Open PRs**: 212 · **Closed issues**: 3649 · **Open issues**: 148 · **Commits**: 11603
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 5 | 1094 | 135 | 44 | 40 | 1077 |
-| last60d | 2026-10-29 | 10 | 1481 | 149 | 109 | 59 | 1538 |
-| 90d | 2026-09-29 | 14 | 1742 | 170 | 139 | 68 | 1875 |
-| last180d | 2026-07-01 | 33 | 2527 | 194 | 272 | 91 | 2678 |
-| 360d | 2026-01-02 | 75 | 3902 | 206 | 414 | 109 | 4217 |
-| last720d | 2025-01-07 | 100 | 6428 | 206 | 1033 | 129 | 6381 |
+| 30d | 2026-11-29 | 5 | 1135 | 141 | 47 | 38 | 1130 |
+| last60d | 2026-10-30 | 9 | 1510 | 154 | 111 | 56 | 1591 |
+| 90d | 2026-09-30 | 14 | 1787 | 176 | 142 | 66 | 1928 |
+| last180d | 2026-07-02 | 33 | 2573 | 199 | 275 | 89 | 2731 |
+| 360d | 2026-01-03 | 75 | 3949 | 212 | 418 | 107 | 4270 |
+| last720d | 2025-01-08 | 100 | 6470 | 212 | 1033 | 127 | 6423 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for rspack lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:03:50Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:30:13Z._
