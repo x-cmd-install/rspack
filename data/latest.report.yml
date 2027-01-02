@@ -2,32 +2,32 @@ about:
   description: "Fast Rust-based bundler for the web with a modernized webpack API 🦀"
   license: MIT
   homepage: https://rspack.rs
-  head: 2fc4c52
+  head: d1dbfd7
   archived: false
   latestVersion: "v2.4.0"
   latestRelease: "v2.4.0"
   latestPrerelease: "v2.4.0-rc.0"
-  collectedAt: 2027-01-01T07:20:38Z
+  collectedAt: 2027-01-02T06:51:37Z
 timeline:
   created: 2022-04-01
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-30
   lastRelease: 2026-12-30
   lastPrerelease: 2026-12-22
 popularity:
   star: 13042
   watcher: 54
-  fork: 922
+  fork: 923
   release: 255
   contributor: 355
-  pullRequest: 14264
-  issue: 3809
+  pullRequest: 14313
+  issue: 3810
 language:
-  Rust: 15842152
-  CSS: 6009790
-  TypeScript: 4619810
+  Rust: 15846725
+  CSS: 6009811
+  TypeScript: 4622355
   MDX: 3635931
-  JavaScript: 1710881
+  JavaScript: 1710946
   EJS: 140873
   HTML: 21264
   Shell: 13191
@@ -38,96 +38,96 @@ language:
   CoffeeScript: 672
   Dockerfile: 541
   Pug: 306
-totalBytes: 32021502
+totalBytes: 32028706
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 5
-    mergedPR: 1192
-    openPR: 130
-    closedIssue: 53
-    openIssue: 34
-    commit: 1255
+    mergedPR: 1210
+    openPR: 133
+    closedIssue: 48
+    openIssue: 35
+    commit: 1298
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 10
-    mergedPR: 1605
-    openPR: 149
-    closedIssue: 121
-    openIssue: 52
-    commit: 1716
+    mergedPR: 1637
+    openPR: 154
+    closedIssue: 120
+    openIssue: 53
+    commit: 1759
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 15
-    mergedPR: 1887
-    openPR: 172
+    mergedPR: 1927
+    openPR: 177
     closedIssue: 154
-    openIssue: 62
-    commit: 2053
+    openIssue: 63
+    commit: 2096
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 34
-    mergedPR: 2660
-    openPR: 195
-    closedIssue: 288
+    mergedPR: 2697
+    openPR: 200
+    closedIssue: 287
     openIssue: 86
-    commit: 2856
+    commit: 2899
   last360d:
-    since: 2026-01-06
-    release: 76
-    mergedPR: 4038
-    openPR: 208
-    closedIssue: 423
+    since: 2026-01-07
+    release: 75
+    mergedPR: 4068
+    openPR: 213
+    closedIssue: 421
     openIssue: 104
-    commit: 4395
+    commit: 4438
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 6571
-    openPR: 208
-    closedIssue: 1045
-    openIssue: 124
-    commit: 6514
+    mergedPR: 6610
+    openPR: 213
+    closedIssue: 1043
+    openIssue: 125
+    commit: 6555
 total:
   release: 255
-  mergedPR: 11929
-  openPR: 208
+  mergedPR: 11971
+  openPR: 213
   closedIssue: 3664
-  openIssue: 145
-  commit: 11711
+  openIssue: 146
+  commit: 11753
 ---
 path: /home/runner/.x-repo/github.com/web-infra-dev/rspack
-collectedAt: 2027-01-01T07:21:01Z
+collectedAt: 2027-01-02T06:52:01Z
 loc:
   Rust:
-    code: 396536
-    comments: 8939
-    blanks: 35170
+    code: 396710
+    comments: 8941
+    blanks: 35173
     files: 1600
   JavaScript:
-    code: 216219
-    comments: 7697
-    blanks: 16107
-    files: 16568
+    code: 216245
+    comments: 7699
+    blanks: 16111
+    files: 16571
   TypeScript:
-    code: 157431
-    comments: 8314
-    blanks: 11758
-    files: 4140
+    code: 157505
+    comments: 8315
+    blanks: 11761
+    files: 4141
   Css:
-    code: 142372
+    code: 142373
     comments: 512
     blanks: 3161
-    files: 1188
+    files: 1189
   Json:
-    code: 24291
+    code: 24294
     comments: 0
     blanks: 15
     files: 1151
   Yaml:
-    code: 12609
+    code: 12556
     comments: 6
-    blanks: 3189
+    blanks: 3160
     files: 9
   Svg:
     code: 6366
@@ -135,7 +135,7 @@ loc:
     blanks: 4
     files: 107
   Toml:
-    code: 3638
+    code: 3641
     comments: 285
     blanks: 558
     files: 115
@@ -200,10 +200,10 @@ loc:
     blanks: 22395
     files: 2020
 total:
-  code: 965657
-  comments: 258359
-  blanks: 94814
-  files: 27318
+  code: 965885
+  comments: 258367
+  blanks: 94795
+  files: 27323
 ---
 
 ---
